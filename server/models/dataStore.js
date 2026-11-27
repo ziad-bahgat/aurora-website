@@ -1247,7 +1247,7 @@ class DataStoreV2 {
         total: Number(data.total) || 0,
         currency: data.currency || 'EGP',
         notes: data.notes || '',
-        paymentMethod: data.paymentMethod || 'Next Bank / CIB / Instapay',
+        paymentMethod: data.paymentMethod || 'Bank transfer / Instapay',
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
       };
